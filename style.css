@@ -1,0 +1,27 @@
+.style1{
+    color: red;
+    text-align: center;
+}
+.style2{
+    color: green; 
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Cambria;
+}
+.style3{
+    color: black;
+    font-size: 14px;
+}
+.style4{
+    width: 250px;
+    height: 250px;
+    margin-left: 500px;
+    margin-top: -120px;
+}
+.info{
+    text-align: left;
+    margin-left: 20px;
+}
+h1{
+    text-align: center;
+}
